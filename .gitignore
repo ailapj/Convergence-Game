@@ -1,11 +1,19 @@
-glove.2024.wikigiga.100d.zip
+# Java build folder
 target/
+
+# IDE files
 .vscode/
 .idea/
+
+# macOS system files
+*.DS_Store
+
+# Compiled classes and logs
 *.class
 *.log
-*.DS_Store
-*.txt
+
+# Large datasets / embeddings (keep locally)
 src/main/resources/filteredNouns.txt
 src/main/resources/wiki_giga_2024_100_*.txt
 glove.2024.wikigiga.100d.zip
+
