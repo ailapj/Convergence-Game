@@ -5,4 +5,5 @@ target/
 *.log
 .DS_Store
 *.txt
+src/main/resources/filteredNouns.txt
 src/main/resources/wiki_giga_2024_100_*.txt
