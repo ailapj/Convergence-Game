@@ -1,0 +1,6 @@
+glove.2024.wikigiga.100d.zip
+target/
+.vscode/
+*.class
+*.log
+.DS_Store
