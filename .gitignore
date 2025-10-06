@@ -1,9 +1,10 @@
 glove.2024.wikigiga.100d.zip
 target/
 .vscode/
+.idea/
 *.class
 *.log
-.DS_Store
+*.DS_Store
 *.txt
 src/main/resources/filteredNouns.txt
 src/main/resources/wiki_giga_2024_100_*.txt
