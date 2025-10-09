@@ -12,10 +12,13 @@ Game Logic: User inputs a valid word (verified against the filtered GloVe list).
 
 Dependencies
 
-Java 11+
-Maven
-ND4J (Deeplearning4j) — vector computation
-Stanford CoreNLP — lemmatization
+Java 11+; 
+
+Maven; 
+
+ND4J (Deeplearning4j) — vector computation; 
+
+Stanford CoreNLP — lemmatization; 
 
 Author
 
