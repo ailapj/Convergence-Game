@@ -13,12 +13,15 @@ Game Logic: User inputs a valid word (verified against the filtered GloVe list).
 Dependencies
 
 Java 11+; 
-
 Maven; 
-
 ND4J (Deeplearning4j) — vector computation; 
-
 Stanford CoreNLP — lemmatization; 
+
+Links to Resources and Files Used 
+ * Top 10,000 English Nouns words: https://github.com/david47k/top-english-wordlists/blob/master/top_english_nouns_lower_100000.txt 
+ * List of stopwrods src (to filter out from the top 10K nouns): https://gist.github.com/sebleier/554280
+ * Glove 100 dimension vector word embedding model: [glove.2024.wikigiga.100d.zip](https://nlp.stanford.edu/data/wordvecs/glove.2024.wikigiga.100d.zip) 
+
 
 Author
 
