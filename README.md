@@ -12,10 +12,10 @@ Game Logic: User inputs a valid word (verified against the filtered GloVe list).
 
 Dependencies
 
-Java 11+; 
-Maven; 
-ND4J (Deeplearning4j) — vector computation; 
-Stanford CoreNLP — lemmatization; 
+* Java 11+; 
+* Maven; 
+* ND4J (Deeplearning4j) — vector computation; 
+* Stanford CoreNLP — lemmatization; 
 
 Links to Resources and Files Used 
  * Top 10,000 English Nouns words: https://github.com/david47k/top-english-wordlists/blob/master/top_english_nouns_lower_100000.txt 
